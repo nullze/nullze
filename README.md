@@ -157,7 +157,7 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 | `2026-12-31 15:55:11` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /docker-compose.yml No tool-specific marker |
 | `2026-12-31 15:55:11` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /appsettings.json No tool-specific marker |
 
-_50 of 50 recent observations shown · refreshed 2026-12-31 22:00 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
+_50 of 50 recent observations shown · refreshed 2026-12-31 22:06 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
 
 <!-- THREAT_DB:END -->
 
