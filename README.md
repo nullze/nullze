@@ -127,10 +127,20 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 
 > Passive honeypot observations from [Cylect perimeter sensors](https://ai.cylect.io/threat-database). Dated, source-qualified evidence. One observation per IP / canary / hour; not total traffic volume. Region describes a source network, not a person.
 
-**Matching observations:** `2,771` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
+**Matching observations:** `2,781` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
 
 | Observed · UTC | Source IP | Region | Evidence / target |
 | :--- | :--- | :--- | :--- |
+| `2027-01-01 00:58:05` | `104.28.193.185` | PL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
+| `2027-01-01 00:58:01` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /.vscode/settings.json No tool-specific marker |
+| `2027-01-01 00:57:59` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /server-info No tool-specific marker |
+| `2027-01-01 00:57:54` | `104.28.193.185` | PL ASN unavailable | Observed HTTP probe GET /appsettings.json No tool-specific marker |
+| `2027-01-01 00:57:54` | `104.28.193.185` | PL ASN unavailable | Observed HTTP probe GET /docker-compose.yml No tool-specific marker |
+| `2027-01-01 00:57:49` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /credentials.json No tool-specific marker |
+| `2027-01-01 00:57:44` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /.pypirc No tool-specific marker |
+| `2027-01-01 00:57:43` | `104.28.193.185` | PL ASN unavailable | Observed HTTP probe GET /.netrc No tool-specific marker |
+| `2027-01-01 00:57:42` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /.docker/config.json No tool-specific marker |
+| `2027-01-01 00:57:33` | `104.28.225.185` | PL ASN unavailable | Observed HTTP probe GET /secrets.json No tool-specific marker |
 | `2026-12-31 20:29:09` | `104.28.214.26` | CL ASN unavailable | Observed HTTP probe GET /service-account.json No tool-specific marker |
 | `2026-12-31 20:29:05` | `104.28.214.26` | CL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
 | `2026-12-31 20:29:04` | `104.28.214.26` | CL ASN unavailable | Observed HTTP probe GET /.vscode/settings.json No tool-specific marker |
@@ -146,18 +156,8 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 | `2026-12-31 17:41:19` | `104.218.51.2` | US ASN unavailable | Observed HTTP probe GET /administrator/index.php No tool-specific marker |
 | `2026-12-31 16:06:55` | `24.128.54.151` | US ASN unavailable | Tried decoy AWS key Canarytoken alert No tool-specific marker |
 | `2026-12-31 15:55:15` | `104.28.251.137` | NL ASN unavailable | Observed HTTP probe GET /firebase.json No tool-specific marker |
-| `2026-12-31 15:55:15` | `104.28.219.138` | NL ASN unavailable | Observed HTTP probe GET /env.json No tool-specific marker |
-| `2026-12-31 15:55:15` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
-| `2026-12-31 15:55:13` | `104.28.251.138` | NL ASN unavailable | Observed HTTP probe GET /api/config No tool-specific marker |
-| `2026-12-31 15:55:13` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /server-info No tool-specific marker |
-| `2026-12-31 15:55:13` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /.npmrc No tool-specific marker |
-| `2026-12-31 15:55:13` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /service-account.json No tool-specific marker |
-| `2026-12-31 15:55:12` | `104.28.219.139` | NL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
-| `2026-12-31 15:55:12` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /.vscode/settings.json No tool-specific marker |
-| `2026-12-31 15:55:11` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /docker-compose.yml No tool-specific marker |
-| `2026-12-31 15:55:11` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /appsettings.json No tool-specific marker |
 
-_50 of 50 recent observations shown · refreshed 2026-12-31 22:06 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
+_50 of 50 recent observations shown · refreshed 2027-01-01 02:46 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
 
 <!-- THREAT_DB:END -->
 
