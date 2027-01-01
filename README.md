@@ -127,10 +127,14 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 
 > Passive honeypot observations from [Cylect perimeter sensors](https://ai.cylect.io/threat-database). Dated, source-qualified evidence. One observation per IP / canary / hour; not total traffic volume. Region describes a source network, not a person.
 
-**Matching observations:** `2,816` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
+**Matching observations:** `2,820` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
 
 | Observed · UTC | Source IP | Region | Evidence / target |
 | :--- | :--- | :--- | :--- |
+| `2027-01-01 14:36:09` | `104.28.220.132` | MA ASN unavailable | Observed HTTP probe GET /.netrc No tool-specific marker |
+| `2027-01-01 14:36:07` | `104.28.252.132` | MA ASN unavailable | Observed HTTP probe GET /.docker/config.json No tool-specific marker |
+| `2027-01-01 14:36:07` | `104.28.252.132` | MA ASN unavailable | Observed HTTP probe GET /.pypirc No tool-specific marker |
+| `2027-01-01 14:35:58` | `104.28.220.132` | MA ASN unavailable | Observed HTTP probe GET /secrets.json No tool-specific marker |
 | `2027-01-01 10:01:59` | `104.28.234.179` | US ASN unavailable | Observed HTTP probe GET /env.json No tool-specific marker |
 | `2027-01-01 10:01:59` | `104.28.202.178` | US ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
 | `2027-01-01 10:01:59` | `104.28.202.178` | US ASN unavailable | Observed HTTP probe GET /firebase.json No tool-specific marker |
@@ -152,12 +156,8 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 | `2027-01-01 05:28:54` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /firebase.json No tool-specific marker |
 | `2027-01-01 05:28:53` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /env.json No tool-specific marker |
 | `2027-01-01 05:28:53` | `104.28.219.138` | NL ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
-| `2027-01-01 05:28:45` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /api/config No tool-specific marker |
-| `2027-01-01 05:28:44` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /.npmrc No tool-specific marker |
-| `2027-01-01 05:28:43` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /service-account.json No tool-specific marker |
-| `2027-01-01 05:28:41` | `104.28.251.138` | NL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
 
-_50 of 50 recent observations shown · refreshed 2027-01-01 11:13 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
+_50 of 50 recent observations shown · refreshed 2027-01-01 18:54 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
 
 <!-- THREAT_DB:END -->
 
