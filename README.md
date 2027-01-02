@@ -127,37 +127,37 @@ history: [CISSP IAT III](https://cylect.io/cissp) · [Tesla report](https://cyle
 
 > Passive honeypot observations from [Cylect perimeter sensors](https://ai.cylect.io/threat-database). Dated, source-qualified evidence. One observation per IP / canary / hour; not total traffic volume. Region describes a source network, not a person.
 
-**Matching observations:** `2,852` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
+**Matching observations:** `2,888` · **Archive window:** `30 days` · **Collection:** `Passive · sampled hourly` · **ARTEX attribution:** `Not established`
 
 | Observed · UTC | Source IP | Region | Evidence / target |
 | :--- | :--- | :--- | :--- |
-| `2027-01-01 23:37:44` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
-| `2027-01-01 23:37:43` | `104.28.251.139` | NL ASN unavailable | Observed HTTP probe GET /firebase.json No tool-specific marker |
-| `2027-01-01 23:37:43` | `104.28.219.138` | NL ASN unavailable | Observed HTTP probe GET /env.json No tool-specific marker |
-| `2027-01-01 23:37:37` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /api/config No tool-specific marker |
-| `2027-01-01 23:37:37` | `104.28.251.137` | NL ASN unavailable | Observed HTTP probe GET /.npmrc No tool-specific marker |
-| `2027-01-01 23:37:37` | `104.28.219.138` | NL ASN unavailable | Observed HTTP probe GET /service-account.json No tool-specific marker |
-| `2027-01-01 23:37:34` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /.vscode/settings.json No tool-specific marker |
-| `2027-01-01 23:37:34` | `104.28.219.139` | NL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
-| `2027-01-01 23:37:32` | `104.28.251.138` | NL ASN unavailable | Observed HTTP probe GET /server-info No tool-specific marker |
-| `2027-01-01 23:37:31` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /appsettings.json No tool-specific marker |
-| `2027-01-01 23:37:30` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /docker-compose.yml No tool-specific marker |
-| `2027-01-01 23:37:28` | `104.28.219.140` | NL ASN unavailable | Observed HTTP probe GET /credentials.json No tool-specific marker |
-| `2027-01-01 23:37:25` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /.netrc No tool-specific marker |
-| `2027-01-01 23:37:24` | `104.28.251.138` | NL ASN unavailable | Observed HTTP probe GET /.docker/config.json No tool-specific marker |
-| `2027-01-01 23:37:23` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /.pypirc No tool-specific marker |
-| `2027-01-01 23:37:18` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /secrets.json No tool-specific marker |
-| `2027-01-01 19:15:58` | `104.28.219.140` | NL ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
-| `2027-01-01 19:15:57` | `104.28.251.137` | NL ASN unavailable | Observed HTTP probe GET /firebase.json No tool-specific marker |
-| `2027-01-01 19:15:57` | `104.28.219.138` | NL ASN unavailable | Observed HTTP probe GET /env.json No tool-specific marker |
-| `2027-01-01 19:15:56` | `104.28.251.138` | NL ASN unavailable | Observed HTTP probe GET /api/config No tool-specific marker |
-| `2027-01-01 19:15:56` | `104.28.219.139` | NL ASN unavailable | Observed HTTP probe GET /settings.json No tool-specific marker |
-| `2027-01-01 19:15:55` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /.npmrc No tool-specific marker |
-| `2027-01-01 19:15:55` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /service-account.json No tool-specific marker |
-| `2027-01-01 19:15:54` | `104.28.251.140` | NL ASN unavailable | Observed HTTP probe GET /server-info No tool-specific marker |
-| `2027-01-01 19:15:54` | `104.28.219.137` | NL ASN unavailable | Observed HTTP probe GET /.vscode/settings.json No tool-specific marker |
+| `2027-01-02 06:05:57` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /debug/pprof No tool-specific marker |
+| `2027-01-02 06:05:57` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /debug/vars No tool-specific marker |
+| `2027-01-02 06:05:57` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /debug No tool-specific marker |
+| `2027-01-02 06:05:56` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /admin/config No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /adminer.php No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /adminer No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /phpMyAdmin/ No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /phpmyadmin/ No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /cpanel No tool-specific marker |
+| `2027-01-02 06:05:55` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /.s3cfg No tool-specific marker |
+| `2027-01-02 06:05:54` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /oauth/token No tool-specific marker |
+| `2027-01-02 06:05:54` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /jolokia No tool-specific marker |
+| `2027-01-02 06:05:54` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /web.config No tool-specific marker |
+| `2027-01-02 06:05:53` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /api/status No tool-specific marker |
+| `2027-01-02 06:05:53` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /api/health No tool-specific marker |
+| `2027-01-02 06:05:53` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /metrics No tool-specific marker |
+| `2027-01-02 06:05:53` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /status No tool-specific marker |
+| `2027-01-02 06:05:53` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /healthz No tool-specific marker |
+| `2027-01-02 06:05:52` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /terraform.tfstate No tool-specific marker |
+| `2027-01-02 06:05:52` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /terraform.tfvars No tool-specific marker |
+| `2027-01-02 06:05:52` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /database.yml No tool-specific marker |
+| `2027-01-02 06:05:52` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /env.js No tool-specific marker |
+| `2027-01-02 06:05:52` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /credentials.json No tool-specific marker |
+| `2027-01-02 06:05:51` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /keys.json No tool-specific marker |
+| `2027-01-02 06:05:51` | `2a05:4140:3::2bcf` | IT ASN unavailable | Observed HTTP probe GET /secrets.json No tool-specific marker |
 
-_50 of 50 recent observations shown · refreshed 2027-01-02 00:45 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
+_50 of 50 recent observations shown · refreshed 2027-01-02 07:47 UTC · [full ledger](https://ai.cylect.io/threat-database) · [ARTEX detection guide](https://ai.cylect.io/artex-detection)_
 
 <!-- THREAT_DB:END -->
 
